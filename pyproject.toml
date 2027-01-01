@@ -38,3 +38,6 @@ include = ["hermes_image_gen_nvidia_nim*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+"hermes_image_gen_nvidia_nim.plugins.image_gen.nvidia_nim" = ["plugin.yaml"]
